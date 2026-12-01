@@ -7,7 +7,7 @@
     <div class="tracking-backdrop" aria-hidden="true"></div>
     <div class="container tracking-layout">
         <div class="tracking-copy reveal">
-            <span class="eyebrow eyebrow-light"><span></span> Shipment visibility</span>
+            <span class="eyebrow eyebrow-light">Shipment visibility</span>
             <h1>Every shipment has a story. <em>Follow yours.</em></h1>
             <p>Enter your consignment or tracking number and our team will help you get the latest update.</p>
             <div class="tracking-points">

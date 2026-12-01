@@ -9,7 +9,7 @@
         <div class="hero-scene-image" role="img" aria-label="Cargo ship and aircraft moving freight around the world"></div>
         <div class="container hero-scene-inner">
             <div class="hero-copy reveal">
-                <span class="eyebrow"><span></span> EP Global Logistics</span>
+                <span class="eyebrow">EP Global Logistics</span>
                 <h1>Moving Your World.<br><em>Delivering Beyond</em><br>Boundaries.</h1>
                 <p>Global logistics solutions for a faster, smarter and more connected world.</p>
                 <div class="hero-actions">
@@ -98,33 +98,33 @@
         <div class="corridor-grid">
             <article class="corridor-card reveal">
                 <span class="corridor-flags" aria-label="United Kingdom to Nigeria">
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1ec-1f1e7.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/gb.svg') }}" alt="" loading="lazy" decoding="async">
                     <span aria-hidden="true">↔</span>
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1f3-1f1ec.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/ng.svg') }}" alt="" loading="lazy" decoding="async">
                 </span>
                 <h3>UK ↔ Nigeria Express Lane</h3>
                 <p>Weekly consolidated air departures from London and Manchester to Lagos, Abuja and Port Harcourt in 3–5 days, plus commercial exports from Nigeria to the UK.</p>
             </article>
             <article class="corridor-card reveal">
                 <span class="corridor-flags" aria-label="United States to Nigeria">
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1fa-1f1f8.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/us.svg') }}" alt="" loading="lazy" decoding="async">
                     <span aria-hidden="true">↔</span>
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1f3-1f1ec.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/ng.svg') }}" alt="" loading="lazy" decoding="async">
                 </span>
                 <h3>USA ↔ Nigeria Air &amp; Ocean</h3>
                 <p>Shop-and-ship consolidation from Houston, New York and Atlanta to Nigeria, alongside RoRo vehicle shipping, FCL/LCL containers and agro-exports.</p>
             </article>
             <article class="corridor-card reveal">
                 <span class="corridor-flags" aria-label="Canada to Nigeria and global destinations">
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1e8-1f1e6.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/ca.svg') }}" alt="" loading="lazy" decoding="async">
                     <span aria-hidden="true">↔</span>
-                    <img src="https://s.w.org/images/core/emoji/17.0.2/svg/1f1f3-1f1ec.svg" alt="" loading="lazy" decoding="async">
+                    <img src="{{ asset('images/flags/ng.svg') }}" alt="" loading="lazy" decoding="async">
                 </span>
                 <h3>Canada ↔ Nigeria &amp; Global</h3>
                 <p>Door-to-door air cargo between Toronto, Calgary, Vancouver and Nigerian cities, with transatlantic connections to the UK and USA.</p>
             </article>
             <article class="corridor-card reveal">
-                <span class="corridor-flags" aria-hidden="true"><img class="corridor-globe" src="https://s.w.org/images/core/emoji/17.0.2/svg/1f310.svg" alt="" loading="lazy" decoding="async"></span>
+                <span class="corridor-flags" aria-hidden="true"><img class="corridor-globe" src="{{ asset('images/flags/globe.svg') }}" alt="" loading="lazy" decoding="async"></span>
                 <h3>China, UAE, Europe &amp; 120+ Countries</h3>
                 <p>End-to-end procurement logistics, supplier pickup and cross-trade freight forwarding across Asia, the Middle East, Europe and Africa.</p>
             </article>
@@ -134,7 +134,7 @@
 
 <section class="feature-band" id="why-us">
     <div class="container feature-grid">
-        <div class="feature-image reveal"><img src="https://images.unsplash.com/photo-1672552226669-f6c3041972ea?auto=format&fit=crop&w=1200&q=85" alt="A warehouse stocked with boxes ready for logistics and fulfillment"></div>
+        <div class="feature-image reveal"><img src="https://images.unsplash.com/photo-1781559818983-4180d744416a?auto=format&fit=crop&w=1400&q=85" alt="A logistics professional coordinating warehouse operations with a tablet" loading="lazy" decoding="async"></div>
         <div class="feature-copy reveal">
             <span class="eyebrow eyebrow-light">The EP approach</span>
             <h2>Clear communication. Thoughtful coordination. <em>Business in motion.</em></h2>

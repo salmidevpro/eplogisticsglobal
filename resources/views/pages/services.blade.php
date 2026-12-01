@@ -30,11 +30,11 @@
                 <div class="service-detail-copy"><span class="service-icon"><i class="fa-solid fa-truck-fast"></i></span><span class="eyebrow">03 / Ground transport</span><h2>Road Transportation</h2><p>Road transportation supports the movement of goods between locations and can form an important part of a wider logistics plan.</p><a class="text-link" href="{{ route('contact') }}">Enquire about road transport <i class="fa-solid fa-arrow-right"></i></a></div>
             </article>
             <article class="service-detail service-detail-reverse reveal" id="cargo">
-                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1672552226669-f6c3041972ea?auto=format&fit=crop&w=1100&q=85" alt="Warehouse cargo handling and storage"></div>
+                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1668786710595-afc9d92f304e?auto=format&fit=crop&w=1100&q=85" alt="Forklift operator handling cargo inside a warehouse" loading="lazy" decoding="async"></div>
                 <div class="service-detail-copy"><span class="service-icon"><i class="fa-solid fa-boxes-stacked"></i></span><span class="eyebrow">04 / Cargo support</span><h2>Cargo Handling & Coordination</h2><p>We can discuss cargo handling and shipment coordination requirements based on your goods, route and preferred logistics arrangement.</p><a class="text-link" href="{{ route('contact') }}">Discuss your cargo <i class="fa-solid fa-arrow-right"></i></a></div>
             </article>
             <article class="service-detail reveal" id="door-to-door">
-                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1100&q=85" alt="Freight truck making a delivery"></div>
+                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1758523670564-d1d6a734dc0b?auto=format&fit=crop&w=1100&q=85" alt="Courier handing a parcel to customers at their front door" loading="lazy" decoding="async"></div>
                 <div class="service-detail-copy"><span class="service-icon"><i class="fa-solid fa-truck-fast"></i></span><span class="eyebrow">05 / Delivery</span><h2>Door-to-Door Delivery</h2><p>We pick up from your doorstep in London, Houston, Toronto or Lagos and deliver directly to your recipient's address anywhere in the world.</p><a class="text-link" href="{{ route('contact') }}">Arrange a delivery <i class="fa-solid fa-arrow-right"></i></a></div>
             </article>
             <article class="service-detail service-detail-reverse reveal" id="customs">
@@ -46,7 +46,7 @@
                 <div class="service-detail-copy"><span class="service-icon"><i class="fa-solid fa-cart-shopping"></i></span><span class="eyebrow">07 / Procurement</span><h2>Procurement &amp; Shop-For-Me</h2><p>Buy from Amazon, eBay, UK high-street brands or US suppliers using our local warehouse addresses. We consolidate, repackage and ship your purchases.</p><a class="text-link" href="{{ route('contact') }}">Ask about shop-for-me <i class="fa-solid fa-arrow-right"></i></a></div>
             </article>
             <article class="service-detail service-detail-reverse reveal" id="fulfillment">
-                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1721937127582-ed331de95a04?auto=format&fit=crop&w=1100&q=85" alt="Boxes stored and organized in a fulfillment warehouse"></div>
+                <div class="service-detail-image"><img src="https://images.unsplash.com/photo-1755599604342-186a96a57570?auto=format&fit=crop&w=1100&q=85" alt="Warehouse team packing boxes for e-commerce orders" loading="lazy" decoding="async"></div>
                 <div class="service-detail-copy"><span class="service-icon"><i class="fa-solid fa-boxes-stacked"></i></span><span class="eyebrow">08 / E-commerce</span><h2>E-Commerce Fulfillment</h2><p>Warehousing, inventory management and international last-mile distribution tailored for cross-border merchants and global brands.</p><a class="text-link" href="{{ route('contact') }}">Plan your fulfillment <i class="fa-solid fa-arrow-right"></i></a></div>
             </article>
         </div>
