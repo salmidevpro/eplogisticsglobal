@@ -23,7 +23,9 @@
             <div class="contact-photo"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85" alt="Professional customer service and business communication"></div>
         </div>
 
-        <form class="contact-form reveal" action="#" method="post" onsubmit="event.preventDefault(); alert('Thank you. The enquiry form will be connected when the backend is implemented.');">
+        <form class="contact-form reveal" name="contact" action="/thanks/" method="post" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
+            <p class="visually-hidden"><label>Leave this field empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
             <h3>Send us an enquiry</h3>
             <p>Fields marked with * are required.</p>
             <label for="name">Full name *</label><input id="name" name="name" type="text" placeholder="Your full name" required>
@@ -33,7 +35,7 @@
             <select id="service" name="service"><option value="">Select a service</option><option>Express Air Freight</option><option>Ocean &amp; Sea Freight</option><option>Road Transportation</option><option>Door-to-Door Delivery</option><option>Customs Brokerage</option><option>Procurement &amp; Shop-For-Me</option><option>E-Commerce Fulfillment</option><option>Cargo Handling</option><option>Other</option></select>
             <label for="message">How can we help? *</label><textarea id="message" name="message" rows="5" placeholder="Tell us about your shipment or enquiry..." required></textarea>
             <button class="button form-submit" type="submit">Send enquiry <i class="fa-solid fa-arrow-right"></i></button>
-            <small class="form-note">This is a frontend demonstration. Form submission will be connected to Laravel when the backend is added.</small>
+            <small class="form-note">Send your enquiry and our team will follow up with you.</small>
         </form>
     </div>
 </section>

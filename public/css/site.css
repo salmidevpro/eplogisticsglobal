@@ -1058,6 +1058,10 @@ em {
         transform: none;
     }
 }
+.tracking-response[hidden],
+.tracking-help[hidden] {
+    display: none !important;
+}
 
 /* EP Global Logistics brand refresh */
 :root {

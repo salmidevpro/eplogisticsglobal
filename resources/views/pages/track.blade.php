@@ -24,19 +24,16 @@
                 <label for="tracking-code">Tracking or consignment number</label>
                 <div class="tracking-input-wrap">
                     <i aria-hidden="true">#</i>
-                    <input id="tracking-code" name="code" type="text" value="{{ request('code') }}" placeholder="e.g. EPGL-123456" maxlength="60" required>
+                    <input id="tracking-code" name="code" type="text" placeholder="e.g. EPGL-123456" maxlength="60" required>
                 </div>
                 <button class="button" type="submit">Request tracking update <span aria-hidden="true">→</span></button>
             </form>
-            @if (request()->filled('code'))
-                <div class="tracking-response" role="status" aria-live="polite">
-                    <i aria-hidden="true">i</i>
-                    <p><strong>We have your reference: {{ request('code') }}</strong><br>Online carrier status is not connected yet. Contact our team with this number and we’ll help you check the latest update.</p>
-                    <a href="{{ route('contact') }}">Contact our team <span aria-hidden="true">→</span></a>
-                </div>
-            @else
-                <p class="tracking-help">Need help finding your number? <a href="{{ route('contact') }}">Talk to our team</a>.</p>
-            @endif
+            <div class="tracking-response" role="status" aria-live="polite" hidden>
+                <i aria-hidden="true">i</i>
+                <p><strong>We have your reference: <span data-tracking-code></span></strong><br>Online carrier status is not connected yet. Contact our team with this number and we’ll help you check the latest update.</p>
+                <a href="{{ route('contact') }}">Contact our team <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="tracking-help" data-tracking-help>Need help finding your number? <a href="{{ route('contact') }}">Talk to our team</a>.</p>
         </div>
     </div>
 </section>
@@ -55,4 +52,21 @@
         </div>
     </div>
 </section>
+
+@push('scripts')
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const code = new URLSearchParams(window.location.search).get('code')?.trim().slice(0, 60);
+
+        if (!code) {
+            return;
+        }
+
+        document.querySelector('#tracking-code').value = code;
+        document.querySelector('[data-tracking-code]').textContent = code;
+        document.querySelector('.tracking-response').hidden = false;
+        document.querySelector('[data-tracking-help]').hidden = true;
+    });
+</script>
+@endpush
 @endsection

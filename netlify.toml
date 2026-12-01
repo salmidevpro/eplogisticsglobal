@@ -1,0 +1,7 @@
+[build]
+  command = "composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader && php artisan netlify:export"
+  publish = "dist"
+
+[build.environment]
+  PHP_VERSION = "8.3"
+  APP_ENV = "production"
